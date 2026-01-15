@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Geraldine Pineda Vega — Electrical Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="topbar">
+      <div class="brand">🎮 YourName.dev</div>
+      <div class="topbar-links">
+        <a href="https://github.com/geraldineisgoated" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="hero-card">
+        <div class="avatar">
+          <div class="avatar-face">:)</div>
+        </div>
+
+        <div class="hero-text">
+          <p class="role">Robotics + Computer Engineering</p>
+          <h1>Your Name</h1>
+          <p class="bio">
+            I build real robots and prototypes — but my portfolio UI is giving “game menu”.
+            <span class="muted">(Hosted on GitHub Pages.)</span>
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">▶ Play (View Projects)</a>
+            <a class="btn" href="https://github.com/geraldineisgoated" target="_blank" rel="noreferrer">⭐ GitHub</a>
+            <a class="btn" href="#" target="_blank" rel="noreferrer">📄 Resume</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section id="projects" class="section">
+        <div class="section-title">
+          <h2>Projects</h2>
+          <p>Click a “tile” like you’re choosing a game.</p>
+        </div>
+
+        <div class="tile-grid">
+          <article class="tile">
+            <div class="tile-thumb thumb1"></div>
+            <div class="tile-body">
+              <h3>CUHK — Electrical Engineering Research</h3>
+              <p class="tile-sub">Research / EE / Testing</p>
+              <p class="tile-desc">
+                Built and validated a research prototype with hands-on debugging and measurements.
+              </p>
+              <div class="tile-actions">
+                <a class="btn small primary" href="#" target="_blank" rel="noreferrer">Open</a>
+                <a class="btn small" href="#" target="_blank" rel="noreferrer">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tile">
+            <div class="tile-thumb thumb2"></div>
+            <div class="tile-body">
+              <h3>Mechatronics Capstone — WALL-E Robot</h3>
+              <p class="tile-sub">Mechatronics / Motors / Integration</p>
+              <p class="tile-desc">
+                Designed a WALL-E dupe: hardware + control + power + testing into a working robot.
+              </p>
+              <div class="tile-actions">
+                <a class="btn small primary" href="#" target="_blank" rel="noreferrer">Open</a>
+                <a class="btn small" href="#" target="_blank" rel="noreferrer">Video</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="tile">
+            <div class="tile-thumb thumb3"></div>
+            <div class="tile-body">
+              <h3>UCSC Lunabotics — Prototype Build</h3>
+              <p class="tile-sub">Robotics / Prototyping</p>
+              <p class="tile-desc">
+                Early subsystem testing + rapid iteration to inform next rover design decisions.
+              </p>
+              <div class="tile-actions">
+                <a class="btn small primary" href="#" target="_blank" rel="noreferrer">Open</a>
+                <a class="btn small" href="#" target="_blank" rel="noreferrer">Photos</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-title">
+          <h2>Skills (Inventory)</h2>
+          <p>Like items you’ve collected in-game.</p>
+        </div>
+
+        <div class="inventory">
+          <span class="item">C/C++</span>
+          <span class="item">Python</span>
+          <span class="item">Embedded</span>
+          <span class="item">PWM + Motors</span>
+          <span class="item">Sensors</span>
+          <span class="item">CAD</span>
+          <span class="item">Prototyping</span>
+          <span class="item">Testing</span>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <p>Send a message like you’re joining a server.</p>
+        </div>
+
+        <div class="contact-card">
+          <p><strong>Email:</strong> <a href="mailto:geraldine.pineda17@gmail.com">geraldine.pineda17@gmail.com</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/geraldineisgoated" target="_blank" rel="noreferrer">github.com/geraldineisgoated</a></p>
+          <p class="muted">Tip: Pin this repo on your GitHub profile so it’s always visible.</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Your Name • Built like a game menu 🎮</p>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
